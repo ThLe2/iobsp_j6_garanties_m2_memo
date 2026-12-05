@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiche mémo — L&#x27;hypothèque conventionnelle</title><style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}
+.enc p,.cols p{margin:6px 0}.enc.ok{background:#F1F7F3;border-left-color:var(--ok)}.enc.ok .t{color:var(--ok)}
+.cols{display:grid;gap:14px;margin:16px 0}.cols.c2{grid-template-columns:1fr 1fr}.cols.c3{grid-template-columns:repeat(3,1fr)}.cols.c4{grid-template-columns:repeat(4,1fr)}.cols.c5,.cols.c6{grid-template-columns:repeat(3,1fr)}
+.cols>div>.enc{margin:0;height:100%}.cols table{margin:0}
+p.src{font-size:12.5px;color:var(--gris-moyen);line-height:1.5}
+td,th{vertical-align:top}
+@media(max-width:760px){.cols.c2,.cols.c3,.cols.c4,.cols.c5,.cols.c6{grid-template-columns:1fr}}
+table.frise{table-layout:fixed;font-size:13px}.enc h3{margin:2px 0 8px;font-family:Georgia,serif;color:var(--prune-fonce);font-size:16px}
+.cols>div>.enc{margin:0}
+</style></head><body>
+<header class="bandeau"><div class="wrap"><div class="chapitre">IOBSP NIVEAU 2 · BLOC 2 · JOURNÉE 6 — MODULE 2</div><h1>L&#x27;hypothèque conventionnelle</h1><p class="sous">Fiche mémo — constitution, champ, coût complet, durée et mainlevée</p></div></header>
+<main class="wrap"><a class="dl" href="J6_M2_Fiche_memo.pdf" download>⬇ Télécharger la fiche mémo (PDF)</a>
+
+<h2>1 · Définition et constitution</h2>
+<div class="enc"><p><b>Article 2385 du code civil</b> — l'hypothèque est l'affectation d'un immeuble en garantie d'une obligation <b>sans dépossession</b> de celui qui la constitue.</p></div>
+<table><thead><tr><th>Règle</th><th>Contenu</th></tr></thead><tbody>
+<tr><td><b>Forme</b></td><td><b>Acte notarié</b> obligatoire (art. 2409)</td></tr>
+<tr><td><b>Constituant</b></td><td>Celui qui a la capacité de disposer de l'immeuble — l'emprunteur ou un tiers</td></tr>
+<tr><td><b>Spécialité</b></td><td>Désignation de chaque immeuble ; somme déterminée pour le capital, <b>à peine de nullité</b></td></tr>
+<tr><td><b>Biens</b></td><td><b>Présents ou futurs</b> depuis 2022 (art. 2414)</td></tr>
+<tr><td><b>Opposabilité et rang</b></td><td>Par l'<b>inscription</b> au service de la publicité foncière</td></tr>
+<tr><td><b>Effets</b></td><td>Droit de préférence · droit de suite</td></tr>
+</tbody></table>
+
+<h2>2 · Quand la choisir</h2>
+<div class="cols c2"><div><div class="enc ok"><span class="t">ELLE S'IMPOSE</span><p>VEFA · construction (CCMI) · travaux · rachat de crédit · garantie sur un autre immeuble que celui financé</p></div></div><div><div class="enc ci"><span class="t">ELLE SE COMPARE</span><p>Achat dans l'ancien : le <b>prêteur de deniers</b> protège autant et coûte moins cher. Achat + travaux : montage mixte</p></div></div></div>
+
+<h2>3 · Le coût complet : quatre postes</h2>
+<table><thead><tr><th>Poste</th><th>Règle</th><th>Prêteur de deniers ?</th></tr></thead><tbody>
+<tr><td><b>Émoluments + TVA</b></td><td>Barème des <b>PRÊTS</b> (A. 444-143) sur le capital : 1,290 % ≤ 6 500 € · 0,532 % → 17 000 € · 0,355 % → 60 000 € · 0,266 % au-delà ; TVA 20 %</td><td>Dus</td></tr>
+<tr><td><b>Taxe de publicité foncière</b></td><td>Taux légal <b>0,70 %</b>, ≈ <b>0,715 %</b> frais d'assiette compris, sur le capital et les accessoires inscrits</td><td><b>Exonérée</b></td></tr>
+<tr><td><b>Contribution de sécurité immobilière</b></td><td><b>0,05 %</b> de la même assiette, minimum <b>8 €</b></td><td>Due</td></tr>
+<tr><td><b>Débours</b></td><td>Formalités, état hypothécaire — forfait de 250 € dans nos cas</td><td>Dus</td></tr>
+</tbody></table>
+<div class="cols c2"><div><div class="enc al"><span class="t">PIÈGE N° 1</span><p>Le barème de la <b>vente</b> (3,870 % / 1,596 % / 1,064 % / 0,799 %) rémunère l'achat, pas la garantie.</p></div></div><div><div class="enc al"><span class="t">PIÈGE N° 2</span><p>La TVA ne porte que sur les émoluments. La majoration de 20 % de l'assiette est une <b>hypothèse</b> de nos cas, pas une règle.</p></div></div></div>
+<div class="enc"><span class="t">REPÈRE</span><p>Dans nos cas, le coût complet se situe autour de <b>1,4 à 1,6 % du capital</b>. C'est un ordre de grandeur, pas une méthode : on chiffre toujours poste par poste.</p></div>
+
+<h2>4 · Durée et mainlevée</h2>
+<table><tbody>
+<tr><td><b>Date extrême</b></td><td>Échéances déterminées : au plus <b>un an après la dernière</b>, dans la limite de 50 ans. Échéance indéterminée ou hypothèque rechargeable : au plus 50 ans (art. 2429)</td></tr>
+<tr><td><b>Renouvellement</b></td><td>Avant la date extrême, sinon l'inscription cesse de produire effet</td></tr>
+<tr><td><b>Mainlevée</b></td><td>Pour libérer le bien avant la date extrême (revente) : émolument fixe <b>78 €</b> (capital ≤ 77 090 €) ou <b>150 €</b>, + TVA, formalités, CSI</td></tr>
+<tr><td><b>Remboursement anticipé</b></td><td>Sans vente, pas de radiation obligatoire</td></tr>
+</tbody></table>
+
+<h2>5 · Exemple chiffré</h2>
+<table><thead><tr><th>Prêt de 240 000 € — assiette 288 000 € (capital + 20 %)</th><th>Montant</th></tr></thead><tbody>
+<tr><td>Émoluments 771,16 € HT + TVA</td><td class="n">925,39 €</td></tr>
+<tr><td>Taxe de publicité foncière (0,715 %)</td><td class="n">2 059,20 €</td></tr>
+<tr><td>Contribution de sécurité immobilière (0,05 %)</td><td class="n">144,00 €</td></tr>
+<tr><td>Débours</td><td class="n">250,00 €</td></tr>
+<tr class="tot"><td>Coût complet</td><td class="n">3 378,59 €</td></tr>
+</tbody></table>
+<p class="src">Sources vérifiées au 04/12/2026 : code civil, art. 2385, 2409 et s., 2414, 2429 (ordonnance n° 2021-1192 du 15 septembre 2021) · code de commerce, art. A. 444-143 · code général des impôts, art. 881 H et 881 M · taxe de publicité foncière : taux légal 0,70 %, 0,715 % frais d'assiette compris. Barèmes à revérifier avant chaque session.</p>
+</main>
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</body></html>
